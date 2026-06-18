@@ -1,4 +1,3 @@
-cat > README.md <<'EOF'
 <div align="center">
 
 # ⚡ Port Watcher
@@ -889,4 +888,3 @@ Resuelve un problema concreto del día a día en desarrollo local.
 ![Linux](https://img.shields.io/badge/Linux-First-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 
 </div>
-EOF
